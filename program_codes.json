@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-10T14:29:53.078126+00:00",
+  "generated_at": "2026-11-30T11:01:41.344180+00:00",
   "source": {
     "fiscal_year": "2026-27",
     "dataset_url": "https://open.canada.ca/data/en/dataset/3c371e57-d487-49fa-bb0d-352ae8dd6e4e",
@@ -13672,8 +13672,8 @@
     {
       "program_code_id": "2315-BGW13",
       "prog_code": "BGW13",
-      "program_name_en": "Visitor Experience and Services (National, Marine, and Urban Parks)",
-      "program_name_fr": "Services et expériences aux visiteurs (Parcs nationaux, marins et urbains)",
+      "program_name_en": "Visitor Experience and Services (National Historic Sites and Canals)",
+      "program_name_fr": "Services et expériences aux visiteurs (Lieux historiques nationaux et canaux)",
       "core_responsibility_en": "Protecting and Presenting Canada's Natural and Cultural Heritage",
       "core_responsibility_fr": "Protéger et mettre en valeur le patrimoine naturel et culturel du Canada",
       "gc_orgID": 2315,
@@ -13685,8 +13685,8 @@
     {
       "program_code_id": "2315-BGW14",
       "prog_code": "BGW14",
-      "program_name_en": "Visitor Experience and Services (National Historic Sites and Canals)",
-      "program_name_fr": "Services et expériences aux visiteurs (Lieux historiques nationaux et canaux)",
+      "program_name_en": "Visitor Experience and Services (National, Marine, and Urban Parks)",
+      "program_name_fr": "Services et expériences aux visiteurs (Parcs nationaux, marins et urbains)",
       "core_responsibility_en": "Protecting and Presenting Canada's Natural and Cultural Heritage",
       "core_responsibility_fr": "Protéger et mettre en valeur le patrimoine naturel et culturel du Canada",
       "gc_orgID": 2315,
