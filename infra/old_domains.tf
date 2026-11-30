@@ -77,6 +77,9 @@ resource "aws_cloudfront_distribution" "old_domain" {
   http_version = "http2"
   price_class  = "PriceClass_100"
 
+  # Unused, for opa_checks
+  default_root_object = "index.html"
+
   # Never reached: the viewer-request function answers every request
   origin {
     domain_name = "lookup.gcorgs.cdssandbox.xyz"
